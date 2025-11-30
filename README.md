@@ -1,3 +1,4 @@
+HEAD
 <img width="1943" height="1093" alt="image" src="https://github.com/user-attachments/assets/cc2ff955-17c2-48c7-81c8-479a0f061850" />
 
 # DevPortfolio Template
@@ -45,6 +46,7 @@ If skills, projects, experience, or education are removed from the config, those
 Here's what the config data structure looks like for each section:
 
 #### Basic Information
+
 ```typescript
 name: "Your Name",
 title: "Your Job Title",
@@ -53,26 +55,30 @@ accentColor: "#1d4ed8", // Hex color for theme
 ```
 
 #### Social Links (all optional)
+
 ```typescript
 social: {
   email: "your-email@example.com",
   linkedin: "https://linkedin.com/in/yourprofile",
-  twitter: "https://twitter.com/yourprofile", 
+  twitter: "https://twitter.com/yourprofile",
   github: "https://github.com/yourusername",
 }
 ```
 
 #### About Section
+
 ```typescript
-aboutMe: "A paragraph describing yourself, your background, interests, and what you're passionate about. This appears in the About section of your portfolio."
+aboutMe: "A paragraph describing yourself, your background, interests, and what you're passionate about. This appears in the About section of your portfolio.";
 ```
 
 #### Skills
+
 ```typescript
-skills: ["JavaScript", "React", "Node.js", "Python", "AWS", "Docker"]
+skills: ["JavaScript", "React", "Node.js", "Python", "AWS", "Docker"];
 ```
 
 #### Projects
+
 ```typescript
 projects: [
   {
@@ -80,11 +86,12 @@ projects: [
     description: "Brief description of what the project does and its impact",
     link: "https://github.com/yourusername/project",
     skills: ["React", "Node.js", "AWS"], // Technologies used
-  }
-]
+  },
+];
 ```
 
 #### Experience
+
 ```typescript
 experience: [
   {
@@ -96,11 +103,12 @@ experience: [
       "Reduced API response times by 40% through optimization",
       "Mentored team of 5 junior developers",
     ],
-  }
-]
+  },
+];
 ```
 
 #### Education
+
 ```typescript
 education: [
   {
@@ -110,10 +118,10 @@ education: [
     achievements: [
       "Graduated Magna Cum Laude with 3.8 GPA",
       "Dean's List all semesters",
-      "President of Computer Science Club"
-    ]
-  }
-]
+      "President of Computer Science Club",
+    ],
+  },
+];
 ```
 
 ### Icons
@@ -185,3 +193,7 @@ This project is fully and completely MIT. See LICENSE.md.
 ## Questions?
 
 Feel free to reach out on [X (Twitter)](https://x.com/rfitzio) if you have any questions or need help.
+
+# Personal--Portfolio
+
+0d01b1a8200ed10857e8d8925868512d9095b76e
