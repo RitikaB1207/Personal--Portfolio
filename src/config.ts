@@ -109,7 +109,7 @@ export const siteConfig: SiteConfig = {
       name: "Personal Portfolio",
       description:
         "Replicated a modern Astro-based portfolio and customized it with polished UI, dynamic sections, and responsive layouts. Built using Astro, Tailwind CSS v4, and TypeScript for a fast, clean, and professional web experience.",
-      link: "https://your-portfolio-link.com/",
+      link: "portfoliobarveritika.netlify.app",
       skills: ["Astro", "Tailwind CSS v4", "TypeScript", "Tabler Icons", "Responsive Design"],
     },
 
