@@ -1,0 +1,120 @@
+---
+import { siteConfig } from "../config";
+const certificates = siteConfig.certificate || [];
+---
+
+{certificates.length > 0 && (
+  <section id="certificate" class="p-8 sm:p-12 md:p-16 lg:p-24">
+    
+    <!-- Title -->
+    <div class="mb-10">
+      <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 fade-in">
+        Certificates
+      </h2>
+      <div
+        class="w-[75px] h-[5px] mt-2 rounded-full"
+        style={`background-color: ${siteConfig.accentColor}`}
+      ></div>
+    </div>
+
+    <!-- Certificate Cards -->
+   <!-- Certificate Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 fade-in-up max-w-6xl mx-auto">
+  {certificates.map((cert) => (
+    <div class="bg-white border border-gray-200 rounded-xl shadow-sm p-6 
+                hover:shadow-xl transition-all duration-300 
+                hover:border-blue-500 hover:-translate-y-1 premium-card">
+
+      <!-- Image with Lightbox -->
+      <a  
+        href={cert.link}
+        target="_blank"
+        class="inline-block mt-3 text-sm font-medium text-black no-underline hover:text-black flex justify-start"
+      >
+      <button 
+        class="w-full flex justify-center"
+        onclick={`openLightbox('${cert.image}')`}
+      >
+        <img 
+          src={cert.image} 
+          alt={cert.title} 
+          class="w-full max-w-[350px] h-[200px] object-cover mx-auto rounded-lg 
+                border border-gray-300 cursor-pointer 
+                hover:scale-[1.03] transition-transform duration-300"
+        />
+      </button>
+
+      <!-- Centered Text -->
+      <div class="text-center mt-4">
+  <h3 class="text-lg font-semibold text-gray-900">
+    {cert.title}
+  </h3>
+
+  <p class="text-sm text-blue-600 mt-1">
+    Issuer : {cert.provider}
+  </p>
+
+  <p class="text-sm text-black-600 mt-1">
+    {cert.description}
+  </p>
+
+          
+        </a>
+      </div>
+
+    </div>
+  ))}
+</div>
+
+
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox"
+         class="fixed inset-0 bg-black/80 hidden items-center justify-center z-[9999]">
+      <img id="lightbox-img"
+           class="max-w-[90%] max-h-[90%] rounded-lg shadow-2xl fade-in" />
+      <button onclick="closeLightbox()"
+        class="absolute top-6 right-8 text-white text-3xl font-bold hover:text-red-400">
+        ✕
+      </button>
+    </div>
+
+    <script>
+      function openLightbox(src) {
+        const box = document.getElementById("lightbox");
+        const img = document.getElementById("lightbox-img");
+        img.src = src;
+        box.classList.remove("hidden");
+        box.classList.add("flex");
+      }
+
+      function closeLightbox() {
+        const box = document.getElementById("lightbox");
+        box.classList.add("hidden");
+        box.classList.remove("flex");
+      }
+    </script>
+
+    <style>
+      .fade-in {
+        animation: fadeIn 1s ease-out forwards;
+      }
+      .fade-in-up {
+        opacity: 0;
+        animation: fadeInUp 1s ease-out forwards;
+      }
+      .premium-card {
+        animation: fadeInUp 1s ease-out forwards;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes fadeInUp {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+
+  </section>
+)}
