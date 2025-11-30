@@ -175,28 +175,28 @@ export const siteConfig: SiteConfig = {
   {
     title: "Web Development & React.js",
     description:"Learned core web development concepts and practical React.js skills through hands-on modules.",
-    image: "../public/Web-Dev-React.jpg",
+    image: "Web-Dev-React.jpg",
     provider: "Udemy",
     link: new URL("https://it-security-training.tiiny.site/")
   },
   {
     title: "The complete JavaScript course 2025 : From Zero to Expert!",
     description:"Learned modern JavaScript (ES6+), advanced concepts, and real-world application development patterns.",
-    image: "../public/JavaScript-2025.jpg",
+    image: "JavaScript-2025.jpg",
     provider: "Udemy",
     link: new URL("https://it-security-training.tiiny.site/")
   },
  {
     title: "Information Security Awareness Training",
     description:"Gained essential knowledge of corporate information security principles and safe digital practices.",
-    image: "../public/IT Security Training.jpg",
+    image: "IT-Security-Training.jpg",
     provider: "Tata Trent Ltd",
     link: new URL("https://it-security-training.tiiny.site/")
   },
   {
     title: "TATA – TCOC Certification",
     description:"Learned key ethical, professional, and compliance guidelines under the TATA Code of Conduct.",
-    image: "../public/TRENT - TCOC.jpg",
+    image: "TRENT-TCOC.jpg",
     provider: "Tata Trent Ltd",
     link: new URL("https://it-security-training.tiiny.site/")
   },
