@@ -25,7 +25,7 @@ export interface EducationItem {
 
 export interface CertificateItem {
   title: string;
-  description:string
+  description: string
   image: string;
   provider: String;
   link: URL;
@@ -77,9 +77,9 @@ export const siteConfig: SiteConfig = {
     "Material UI",
     "UI/UX Design",
     "Webpack",
-    "Web Server" ,
-     "Express.js" ,
-     "TypeScript",
+    "Web Server",
+    "Express.js",
+    "TypeScript",
     "Git & GitHub",
     "Responsive Design",
   ],
@@ -95,22 +95,22 @@ export const siteConfig: SiteConfig = {
       name: "The Quick Quiz",
       description:
         "Developed an interactive quiz app with dynamic UI, progress tracking, and a spinning loader using JavaScript and CSS animations. Integrated the Open Trivia DB API with Fetch API and Local Storage for managing scores. Utilized modern ES6+ features and responsive design for a smooth user experience.",
-      link: "https://quickquizreact.netlify.app/",
-      skills: ["React", "JavaScript", "CSS", "Netlify Deployment"],
+      link: "https://quick-quiz-pi.vercel.app/",
+      skills: ["React", "JavaScript", "CSS", "Vercel Deployment"],
     },
     {
       name: "React Product Catalog",
       description:
         "Developed a responsive product catalog application with dynamic search and category-based filtering using React. Implemented reusable component architecture, optimized rendering, and clean UI interactions for an efficient browsing experience.",
-      link: "https://reactproductsapp.netlify.app/",
-      skills: ["React", "JavaScript", "CSS", "Webpack","Web Server" , "Express.js" , "Netlify Deployment"],
+      link: "https://react-product-app-liart.vercel.app/",
+      skills: ["React", "JavaScript", "CSS", "Webpack", "Web Server", "Express.js", "Vercel Deployment"],
     },
     {
       name: "Personal Portfolio",
       description:
         "Replicated a modern Astro-based portfolio and customized it with polished UI, dynamic sections, and responsive layouts. Built using Astro, Tailwind CSS v4, and TypeScript for a fast, clean, and professional web experience.",
-      link: "https://ritikabarvepersonalportfolio.netlify.app/",
-      skills: ["Astro", "Tailwind CSS v4", "TypeScript", "Tabler Icons", "Responsive Design"],
+      link: "#",
+      skills: ["Astro", "Tailwind CSS v4", "TypeScript", "Tabler Icons", "Responsive Design", "Vercel Deployment"],
     },
 
   ],
@@ -172,35 +172,35 @@ export const siteConfig: SiteConfig = {
   ],
 
   certificate: [
-  {
-    title: "Web Development & React.js",
-    description:"Learned core web development concepts and practical React.js skills through hands-on modules.",
-    image: "Web-Dev-React.jpg",
-    provider: "Udemy",
-    link: new URL("https://it-security-training.tiiny.site/")
-  },
-  {
-    title: "The complete JavaScript course 2025 : From Zero to Expert!",
-    description:"Learned modern JavaScript (ES6+), advanced concepts, and real-world application development patterns.",
-    image: "JavaScript-2025.jpg",
-    provider: "Udemy",
-    link: new URL("https://it-security-training.tiiny.site/")
-  },
- {
-    title: "Information Security Awareness Training",
-    description:"Gained essential knowledge of corporate information security principles and safe digital practices.",
-    image: "IT-Security-Training.jpg",
-    provider: "Tata Trent Ltd",
-    link: new URL("https://it-security-training.tiiny.site/")
-  },
-  {
-    title: "TATA – TCOC Certification",
-    description:"Learned key ethical, professional, and compliance guidelines under the TATA Code of Conduct.",
-    image: "TRENT-TCOC.jpg",
-    provider: "Tata Trent Ltd",
-    link: new URL("https://it-security-training.tiiny.site/")
-  },
-  
-]
+    {
+      title: "Web Development & React.js",
+      description: "Learned core web development concepts and practical React.js skills through hands-on modules.",
+      image: "Web-Dev-React.jpg",
+      provider: "Udemy",
+      link: new URL("https://it-security-training.tiiny.site/")
+    },
+    {
+      title: "The complete JavaScript course 2025 : From Zero to Expert!",
+      description: "Learned modern JavaScript (ES6+), advanced concepts, and real-world application development patterns.",
+      image: "JavaScript-2025.jpg",
+      provider: "Udemy",
+      link: new URL("https://it-security-training.tiiny.site/")
+    },
+    {
+      title: "Information Security Awareness Training",
+      description: "Gained essential knowledge of corporate information security principles and safe digital practices.",
+      image: "IT-Security-Training.jpg",
+      provider: "Tata Trent Ltd",
+      link: new URL("https://it-security-training.tiiny.site/")
+    },
+    {
+      title: "TATA – TCOC Certification",
+      description: "Learned key ethical, professional, and compliance guidelines under the TATA Code of Conduct.",
+      image: "TRENT-TCOC.jpg",
+      provider: "Tata Trent Ltd",
+      link: new URL("https://it-security-training.tiiny.site/")
+    },
+
+  ]
 
 };
