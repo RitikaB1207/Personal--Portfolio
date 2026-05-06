@@ -66,7 +66,7 @@ export const siteConfig: SiteConfig = {
   },
 
   aboutMe:
-    "I am a Frontend Developer with 2+ years of experience in building responsive, user-centric websites using JavaScript, React.js, HTML, CSS, and Tailwind CSS. At Tata Trent Ltd, I have developed and maintained multi-brand e-commerce platforms, implemented dynamic layouts, structured navigation, collection pages, policy pages, and custom product detail pages. I’ve worked extensively on scalable UI components, advanced mega-menu structures, and checkout flows, ensuring pixel-perfect execution and seamless user experiences. I collaborate closely with designers, QA, and backend teams to deliver high-quality, performant interfaces. I hold a Bachelor of Engineering (BE) in Electronics Engineering from Mumbai University.",
+    "I am a Frontend Developer with 3+ years of experience in building responsive, user-centric websites using JavaScript, React.js, HTML, CSS, and Tailwind CSS. At Tata Trent Ltd, I have developed and maintained multi-brand e-commerce platforms, implemented dynamic layouts, structured navigation, collection pages, policy pages, and custom product detail pages. I’ve worked extensively on scalable UI components, advanced mega-menu structures, and checkout flows, ensuring pixel-perfect execution and seamless user experiences. I collaborate closely with designers, QA, and backend teams to deliver high-quality, performant interfaces. I hold a Bachelor of Engineering (BE) in Electronics Engineering from Mumbai University.",
 
   skills: [
     "Javascript",
@@ -116,14 +116,33 @@ export const siteConfig: SiteConfig = {
   ],
 
   experience: [
+
+    {
+      company: "Tata Trent LTD",
+      title: "Frontend Web Developer - Executive",
+      dateRange: "April 2026 - Present",
+      bullets: [
+        "Leveraging Web Components, browser APIs, Git workflows, and AI-assisted development to accelerate prototyping and streamline development.",
+        "Collaborating closely with cross-functional teams to ensure smooth execution and timely delivery aligned with business milestones.",
+        "Developing and maintaining responsive UI using React.js, Tailwind CSS, and Material UI, while improving development efficiency and overall application performance."
+      ],
+    },
     {
       company: "Tata Trent LTD",
       title: "Frontend Web Developer - Junior Executive",
-      dateRange: "25 Jan 2023 - Present",
+      dateRange: "Jan 2024 - April 2026",
       bullets: [
         "Built dynamic product listings, policy and cookie-consent pages, checkout integrations, and brand-specific modules using reusable React components aligned with Figma designs and UI best practices.",
         "Led front-end delivery for fashion and grocery platforms by implementing React-based collection showcases, filtering logic, and custom product detail pages.",
         "Collaborated with designers, QA, and backend teams to integrate APIs, refine UX flows, and improve performance and code quality across all the applications.",
+      ],
+    },
+    {
+      company: "Tata Trent LTD",
+      title: "Frontend Web Developer - Trainee",
+      dateRange: "Jan 2023 - Jan 2024",
+      bullets: [
+        "Built responsive web pages and UI components using HTML5, CSS3, and JavaScript, including Apparel Lookbooks and Club Membership pages to enhance product discovery and engagement.",
       ],
     },
     {
