@@ -28,7 +28,6 @@ export interface CertificateItem {
   description: string
   image: string;
   provider: String;
-  link: URL;
 }
 
 export interface SiteConfig {
@@ -66,16 +65,17 @@ export const siteConfig: SiteConfig = {
   },
 
   aboutMe:
-    "I am a Frontend Developer with 3+ years of experience in building responsive, user-centric websites using JavaScript, React.js, HTML, CSS, and Tailwind CSS. At Tata Trent Ltd, I have developed and maintained multi-brand e-commerce platforms, implemented dynamic layouts, structured navigation, collection pages, policy pages, and custom product detail pages. I’ve worked extensively on scalable UI components, advanced mega-menu structures, and checkout flows, ensuring pixel-perfect execution and seamless user experiences. I collaborate closely with designers, QA, and backend teams to deliver high-quality, performant interfaces. I hold a Bachelor of Engineering (BE) in Electronics Engineering from Mumbai University.",
+   "Frontend Developer with 3.6+ years of experience at Tata Trent, specializing in React.js, JavaScript and modern frontend development. Experienced in developing responsive, scalable enterprise e-commerce applications with reusable React components, REST API integration, authentication, React Hooks, lazy loading and performance optimization.Hands-on experience with TypeScript, Tailwind CSS with a strong interest in building applications using React.js and Next.js.Have led multiple projects including Universal Consent and Preference Management, Zudio Banner CRM, and frontend functionality development for Westside, Samoh, and Burnt Toast.",
 
   skills: [
-    "Javascript",
-    "React",
-    "HTML",
-    "CSS",
+    "React.js",
+    "Next.js",
+    "Javascript (ES6+)",
+    "API Integration",
+    "Authentication",
+    "HTML5",
+    "CSS3",
     "Tailwind CSS",
-    "Material UI",
-    "UI/UX Design",
     "Webpack",
     "Web Server",
     "Express.js",
@@ -119,40 +119,42 @@ export const siteConfig: SiteConfig = {
 
     {
       company: "Tata Trent LTD",
-      title: "Frontend Web Developer - Executive",
+      title: "Executive - Frontend Web Developer",
       dateRange: "April 2026 - Present",
       bullets: [
-        "Leveraging Web Components, browser APIs, Git workflows, and AI-assisted development to accelerate prototyping and streamline development.",
-        "Collaborating closely with cross-functional teams to ensure smooth execution and timely delivery aligned with business milestones.",
-        "Developing and maintaining responsive UI using React.js, Tailwind CSS, and Material UI, while improving development efficiency and overall application performance."
-      ],
+       "Developing and maintaining responsive, scalable frontend applications using React.js, JavaScript, TypeScript, Tailwind CSS.",
+      "Working with REST APIs, browser APIs and modern frontend development workflows to build and integrate application functionality.",
+      "Collaborating with product, backend and other cross-functional teams to deliver frontend features aligned with business requirements.",
+      "Developed Universal Consent and Preference Management for Samoh, implementing dynamic consent workflows and user preference handling."
+],
     },
     {
       company: "Tata Trent LTD",
-      title: "Frontend Web Developer - Junior Executive",
+      title: "- Junior Executive -Frontend Web Developer",
       dateRange: "Jan 2024 - April 2026",
       bullets: [
-        "Built dynamic product listings, policy and cookie-consent pages, checkout integrations, and brand-specific modules using reusable React components aligned with Figma designs and UI best practices.",
-        "Led front-end delivery for fashion and grocery platforms by implementing React-based collection showcases, filtering logic, and custom product detail pages.",
-        "Collaborated with designers, QA, and backend teams to integrate APIs, refine UX flows, and improve performance and code quality across all the applications.",
-      ],
+        "Developed and maintained multi-brand e-commerce applications using React.js, JavaScript, HTML5 and CSS3, with reusable component-based architecture.",
+        "Integrated REST APIs for dynamic product data rendering and utilized React Hooks (useState, useEffect), conditional rendering, and Lazy Loading strategies to deliver scalable, seamless user experiences.",
+        "Debugged and optimized React-based applications to improve frontend responsiveness and user experience."
+        ],
     },
     {
       company: "Tata Trent LTD",
-      title: "Frontend Web Developer - Trainee",
+      title: "Trainee - Frontend Web Developer",
       dateRange: "Jan 2023 - Jan 2024",
       bullets: [
-        "Built responsive web pages and UI components using HTML5, CSS3, and JavaScript, including Apparel Lookbooks and Club Membership pages to enhance product discovery and engagement.",
-      ],
+        "Built responsive web pages and reusable UI components using HTML5, CSS3 and JavaScript.",
+        "Developed internal employee platforms involving authentication, employee ID validation and API integration.",
+        "Collaborated with backend teams to implement frontend functionality and integrations."
+
+        ],
     },
     {
       company: "Step One Digital Solutions, Mumbai",
       title: "Frontend Web Developer Intern",
       dateRange: "Jun 2021 - Aug 2021",
       bullets: [
-        "Conducted UX analysis of 50+ digital marketing websites, evaluating navigation, visual hierarchy, contrast, and CTAs, presented actionable insights in a structured PowerPoint report.",
-        "Designed the front-end interface for a live event registration platform and community page, while also supporting basic database management activities.",
-        "Built practical WordPress experience by mapping and structuring the homepage for Step One Digital Solutions.",
+        "Analyzed 50+ websites for UX improvements and designed frontend pages for an event registration platform using HTML, CSS, JavaScript & WordPress."
       ],
     },
   ],
@@ -192,32 +194,40 @@ export const siteConfig: SiteConfig = {
 
   certificate: [
     {
+      title: "Appreciation certificate",
+      description: "Grateful to receive a Certificate of Appreciation for my contribution to the successful completion of the EOSS activity for Westside GCC and Burnt Toast at Tata Trent Ltd. It was a rewarding experience where I took ownership, collaborated closely with cross-functional teams, and addressed production challenges to drive a smooth and successful delivery.",
+      image: "Tata Trent - Appreciation certificate.jpg",
+      provider: "Tata Trent Ltd"
+    },
+    {
+      title: "AI Tools Workshop",
+      description: "Learned core web development concepts and practical React.js skills through hands-on modules.",
+      image: "AI Tools Workshop.jpg",
+      provider: "Be10X"
+    },
+    {
       title: "Web Development & React.js",
       description: "Learned core web development concepts and practical React.js skills through hands-on modules.",
       image: "Web-Dev-React.jpg",
-      provider: "Udemy",
-      link: new URL("https://it-security-training.tiiny.site/")
+      provider: "Udemy"
     },
     {
       title: "The complete JavaScript course 2025 : From Zero to Expert!",
       description: "Learned modern JavaScript (ES6+), advanced concepts, and real-world application development patterns.",
       image: "JavaScript-2025.jpg",
-      provider: "Udemy",
-      link: new URL("https://it-security-training.tiiny.site/")
+      provider: "Udemy"
     },
     {
       title: "Information Security Awareness Training",
       description: "Gained essential knowledge of corporate information security principles and safe digital practices.",
       image: "IT-Security-Training.jpg",
       provider: "Tata Trent Ltd",
-      link: new URL("https://it-security-training.tiiny.site/")
     },
     {
-      title: "TATA – TCOC Certification",
+      title: "TATA - TCOC Certification",
       description: "Learned key ethical, professional, and compliance guidelines under the TATA Code of Conduct.",
       image: "TRENT-TCOC.jpg",
-      provider: "Tata Trent Ltd",
-      link: new URL("https://it-security-training.tiiny.site/")
+      provider: "Tata Trent Ltd"
     },
 
   ]
