@@ -54,7 +54,7 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   name: "Ritika Barve",
-  title: "Frontend Web Developer | React.js Developer | UI/ UX Enthusiast",
+  title: "Executive - Frontend Developer @ Tata Trent Ltd | React.js • TypeScript • Next.js • JavaScript • HTML5 • CSS3  | Building Scalable Web Platforms | 3.7+ YOE",
   description: "Portfolio website of Ritika Barve",
   accentColor: "#1d4ed8",
 
@@ -65,7 +65,7 @@ export const siteConfig: SiteConfig = {
   },
 
   aboutMe:
-   "Frontend Developer with 3.6+ years of experience at Tata Trent, specializing in React.js, JavaScript and modern frontend development. Experienced in developing responsive, scalable enterprise e-commerce applications with reusable React components, REST API integration, authentication, React Hooks, lazy loading and performance optimization.Hands-on experience with TypeScript, Tailwind CSS with a strong interest in building applications using React.js and Next.js.Have led multiple projects including Universal Consent and Preference Management, Zudio Banner CRM, and frontend functionality development for Westside, Samoh, and Burnt Toast.",
+   "Frontend Developer with 3.7+ years of experience at Tata Trent, specializing in React.js, JavaScript and modern frontend development. Experienced in developing responsive, scalable enterprise e-commerce applications with reusable React components, REST API integration, authentication, React Hooks, lazy loading and performance optimization.Hands-on experience with TypeScript, Tailwind CSS with a strong interest in building applications using React.js and Next.js.Have led multiple projects including Universal Consent and Preference Management, Zudio Banner CRM, and frontend functionality development for Westside, Samoh, and Burnt Toast.",
 
   skills: [
     "React.js",
